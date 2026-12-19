@@ -1,3 +1,16 @@
+<div align="center">
+  <img src="./assets/calculator-banner.svg" alt="Stand-Alone Scientific &amp; Currency Calculator" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript ES6" />
+  <img src="https://img.shields.io/badge/Offline-100%25-10b981?style=flat-square" alt="100% Offline" />
+  <img src="https://img.shields.io/badge/Koya_University-Stage_3_SE-1e293b?style=flat-square" alt="Koya University Stage 3 SE" />
+</div>
+
+<br/>
 # Stand-Alone Scientific & Currency Calculator
 
 A lightweight, offline-capable web calculator built as a **Stage 3 Software Engineering** group project at **Koya University (Faculty of Science & Health, Department of Computer Science)**, supervised by **Dr. Darwn Ali**.
