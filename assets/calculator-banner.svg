@@ -1,0 +1,194 @@
+<svg width="880" height="280" viewBox="0 0 880 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1322"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="880" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#93c5fd">
+        <animate attributeName="stop-color" values="#93c5fd;#5eead4;#6ee7b7;#93c5fd" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#34d399">
+        <animate attributeName="stop-color" values="#34d399;#60a5fa;#5eead4;#34d399" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="20%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="82%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="876" height="276" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .eq1 { animation: show1 8s infinite; }
+    .eq2 { animation: show2 8s infinite; }
+    @keyframes show1 {
+      0%, 44% { opacity: 1; }
+      50%, 94% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes show2 {
+      0%, 44% { opacity: 0; }
+      50%, 94% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    .pulseEq { animation: pulseEq 2.2s ease-in-out infinite; }
+    @keyframes pulseEq {
+      0%, 100% { fill: #10b981; }
+      50% { fill: #34d399; }
+    }
+    .pulseCurr { animation: pulseCurr 4s ease-in-out infinite; }
+    @keyframes pulseCurr {
+      0%, 45%, 100% { stroke: #14b8a6; stroke-opacity: 0.45; }
+      65%, 85% { stroke: #5eead4; stroke-opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="2" y="2" width="876" height="276" rx="16" fill="url(#bg)"/>
+    <rect x="2" y="2" width="876" height="276" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="28 28" dur="14s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="2" y="2" width="876" height="276" fill="url(#glowA)"/>
+    <rect x="2" y="2" width="876" height="276" fill="url(#glowB)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle drifting math glyphs -->
+    <text x="64" y="240" fill="#3b82f6" font-size="22" opacity="0.22" class="mono">
+      &#8730;x
+      <animate attributeName="y" values="260;30" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.24;0" dur="11s" repeatCount="indefinite"/>
+    </text>
+    <text x="260" y="220" fill="#14b8a6" font-size="20" opacity="0.2" class="mono">
+      &#960;
+      <animate attributeName="y" values="265;25" dur="13s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.22;0" dur="13s" begin="2s" repeatCount="indefinite"/>
+    </text>
+    <text x="480" y="230" fill="#10b981" font-size="18" opacity="0.2" class="mono">
+      sin(30)
+      <animate attributeName="y" values="265;30" dur="12s" begin="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.2;0" dur="12s" begin="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="560" y="200" fill="#60a5fa" font-size="18" opacity="0.18" class="mono">
+      x&#178;
+      <animate attributeName="y" values="260;35" dur="10s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.22;0" dur="10s" begin="1s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Left Content -->
+    <g transform="translate(54, 58)">
+      <!-- Label -->
+      <rect x="0" y="0" width="176" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="17" fill="#cbd5e1" font-size="11" font-weight="600" class="mono">100% OFFLINE WEB APP</text>
+
+      <!-- Title -->
+      <text x="0" y="76" font-size="38" font-weight="800" fill="url(#titleGrad)" class="sans">Scientific &amp; Currency</text>
+      <text x="0" y="118" font-size="38" font-weight="800" fill="#f8fafc" class="sans">Calculator</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="148" font-size="14" fill="#94a3b8" class="sans">Stage 3 Software Engineering Project &#8212; Koya University</text>
+
+      <!-- Feature pills -->
+      <g transform="translate(0, 170)">
+        <rect x="0" y="0" width="152" height="28" rx="7" fill="#0f292e" stroke="#14b8a6" stroke-width="1"/>
+        <text x="76" y="18" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="600" class="mono">IQD &#8644; USD (1,700)</text>
+
+        <rect x="164" y="0" width="136" height="28" rx="7" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+        <text x="232" y="18" text-anchor="middle" fill="#93c5fd" font-size="11.5" font-weight="600" class="mono">sin / cos / log</text>
+
+        <rect x="312" y="0" width="128" height="28" rx="7" fill="#142921" stroke="#10b981" stroke-width="1"/>
+        <text x="376" y="18" text-anchor="middle" fill="#6ee7b7" font-size="11.5" font-weight="600" class="mono">Zero Setup</text>
+      </g>
+    </g>
+
+    <!-- Right Content: Animated Calculator Mockup -->
+    <g transform="translate(626, 26)">
+      <!-- Body -->
+      <rect x="0" y="0" width="196" height="228" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+
+      <!-- Header -->
+      <text x="14" y="25" fill="#f1f5f9" font-size="12" font-weight="700" class="sans">Calculator</text>
+      <rect x="114" y="10" width="68" height="20" rx="10" fill="#0f172a" stroke="#14b8a6" stroke-width="1" class="pulseCurr"/>
+      <text x="148" y="23.5" text-anchor="middle" fill="#5eead4" font-size="8.5" font-weight="700" class="mono">IQD&#8644;USD</text>
+
+      <!-- Dual Display -->
+      <rect x="12" y="38" width="172" height="52" rx="9" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <!-- Cycle 1: Scientific Math -->
+      <g class="eq1">
+        <text x="174" y="57" text-anchor="end" fill="#64748b" font-size="10.5" class="mono">5 + sin(30)</text>
+        <text x="174" y="80" text-anchor="end" fill="#f8fafc" font-size="22" font-weight="700" class="mono">5.5</text>
+      </g>
+      <!-- Cycle 2: Currency Conversion -->
+      <g class="eq2">
+        <text x="174" y="57" text-anchor="end" fill="#5eead4" font-size="10.5" class="mono">17,000 IQD &#8594; USD</text>
+        <text x="174" y="80" text-anchor="end" fill="#6ee7b7" font-size="22" font-weight="700" class="mono">$10</text>
+      </g>
+
+      <!-- Sci Row -->
+      <g transform="translate(12, 99)" font-size="8.5" font-weight="600" class="mono">
+        <rect x="0" y="0" width="32" height="20" rx="5" fill="#273449"/><text x="16" y="13.5" text-anchor="middle" fill="#cbd5e1">&#8730;x</text>
+        <rect x="35" y="0" width="32" height="20" rx="5" fill="#273449"/><text x="51" y="13.5" text-anchor="middle" fill="#cbd5e1">x&#178;</text>
+        <rect x="70" y="0" width="32" height="20" rx="5" fill="#273449"/><text x="86" y="13.5" text-anchor="middle" fill="#cbd5e1">sin</text>
+        <rect x="105" y="0" width="32" height="20" rx="5" fill="#273449"/><text x="121" y="13.5" text-anchor="middle" fill="#cbd5e1">cos</text>
+        <rect x="140" y="0" width="32" height="20" rx="5" fill="#273449"/><text x="156" y="13.5" text-anchor="middle" fill="#cbd5e1">&#960;</text>
+      </g>
+
+      <!-- Main Keypad Rows -->
+      <g transform="translate(12, 125)" font-size="10" font-weight="700" class="mono">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="40" height="20" rx="5" fill="#334155"/><text x="20" y="14" text-anchor="middle" fill="#e2e8f0">7</text>
+        <rect x="44" y="0" width="40" height="20" rx="5" fill="#334155"/><text x="64" y="14" text-anchor="middle" fill="#e2e8f0">8</text>
+        <rect x="88" y="0" width="40" height="20" rx="5" fill="#334155"/><text x="108" y="14" text-anchor="middle" fill="#e2e8f0">9</text>
+        <rect x="132" y="0" width="40" height="20" rx="5" fill="#2563eb"/><text x="152" y="14" text-anchor="middle" fill="#fff">&#247;</text>
+        <!-- Row 2 -->
+        <rect x="0" y="24" width="40" height="20" rx="5" fill="#334155"/><text x="20" y="38" text-anchor="middle" fill="#e2e8f0">4</text>
+        <rect x="44" y="24" width="40" height="20" rx="5" fill="#334155"/><text x="64" y="38" text-anchor="middle" fill="#e2e8f0">5</text>
+        <rect x="88" y="24" width="40" height="20" rx="5" fill="#334155"/><text x="108" y="38" text-anchor="middle" fill="#e2e8f0">6</text>
+        <rect x="132" y="24" width="40" height="20" rx="5" fill="#2563eb"/><text x="152" y="38" text-anchor="middle" fill="#fff">&#215;</text>
+        <!-- Row 3 -->
+        <rect x="0" y="48" width="40" height="20" rx="5" fill="#334155"/><text x="20" y="62" text-anchor="middle" fill="#e2e8f0">1</text>
+        <rect x="44" y="48" width="40" height="20" rx="5" fill="#334155"/><text x="64" y="62" text-anchor="middle" fill="#e2e8f0">2</text>
+        <rect x="88" y="48" width="40" height="20" rx="5" fill="#334155"/><text x="108" y="62" text-anchor="middle" fill="#e2e8f0">3</text>
+        <rect x="132" y="48" width="40" height="20" rx="5" fill="#2563eb"/><text x="152" y="62" text-anchor="middle" fill="#fff">+</text>
+        <!-- Row 4 -->
+        <rect x="0" y="72" width="84" height="20" rx="5" fill="#334155"/><text x="42" y="86" text-anchor="middle" fill="#e2e8f0">0</text>
+        <rect x="88" y="72" width="40" height="20" rx="5" fill="#334155"/><text x="108" y="86" text-anchor="middle" fill="#e2e8f0">.</text>
+        <rect x="132" y="72" width="40" height="20" rx="5" class="pulseEq"/><text x="152" y="86" text-anchor="middle" fill="#fff">=</text>
+      </g>
+    </g>
+
+    <!-- Bottom scanline -->
+    <rect x="-260" y="274" width="260" height="4" fill="url(#scan)">
+      <animate attributeName="x" from="-260" to="880" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="2" y="2" width="876" height="276" rx="16" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
